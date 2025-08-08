@@ -4,6 +4,14 @@
 
 ---
 
+## 快速开始
+
+> 本项目 已经上传`pypi`,可以直接使用`pip`进行安装.
+
+```bash
+pip install xbkit
+```
+
 ## 功能介绍
 
 - bots # ncatbot 的扩展功能
