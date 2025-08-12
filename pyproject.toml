@@ -38,3 +38,9 @@ override-dependencies = [
     # 为了避免冲突,我们强制指定pyee依赖项为13.0.0
     "pyee>=13.0.0",
 ]
+
+[dependency-groups]
+dev = [
+    "build>=1.3.0",
+    "twine>=6.1.0",
+]
