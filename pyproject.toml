@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xbkit"
-version = "0.1.1"
+version = "0.1.2"
 authors = [
     { name = "xb1520", email = "xb1520@foxmail.com" }
 ]
@@ -24,7 +24,7 @@ Issues = "https://github.com/xb1520/xbkit/issues"
 
 [project.optional-dependencies]
 bot = [
-  "ncatbot>=3.8.9.post1",
+  "ncatbot==3.8.9.post1",
 ]
 browser = [
     "playwright>=1.54.0",
